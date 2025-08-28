@@ -1,0 +1,43 @@
+.container{
+    display: grid;
+    grid-template-areas: 
+    "header header"
+    "profil main"
+    "sidebar main"
+    "sidebar comment"
+    "footer footer"
+    ;
+    gap: 10px;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 1fr 2fr 4fr 2fr 1fr;
+}
+.container div{
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header{
+    grid-area: header;
+    background-color: red;
+}
+.profil{
+    grid-area: profil;
+    background-color: aqua;
+}
+.sidebar{
+    grid-area: sidebar;
+    background-color: yellow;
+}
+.main{
+    grid-area: main;
+    background-color: green;
+}
+.comment{
+    grid-area: comment;
+    background-color: blue;
+}
+.footer{
+    grid-area: footer;
+    background-color: brown;
+}
